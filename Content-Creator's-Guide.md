@@ -6,7 +6,7 @@ After a successful login into the administration backend choose **Components > C
 
 The next screen allows you to manage the submitted POIs.
 
-[[![Manage POIs](http://www.urenio.org/github-images/2-admin-manage-POIs.png)|http://www.urenio.org/github-images/2-admin-manage-POIs.png]]
+![Manage POIs](http://www.urenio.org/github-images/2-admin-manage-POIs.png)
 
 ***
 
