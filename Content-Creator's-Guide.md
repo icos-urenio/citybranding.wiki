@@ -12,7 +12,11 @@ The next screen allows you to manage the submitted POIs and to perform various a
 
 ### Add/Edit Points of Interest
 
-You can add a new POI by clicking the "New" button on the upper-left corner. You can also edit an existing POI by clicking its name.
+You can add a new POI by clicking the "New" button on the upper-left corner. In the next screen you can add the POI's details.
+
+![Add New POI Screen](http://www.urenio.org/github-images/3-admin-add-new-POI.png)
+
+You can edit an existing POI by clicking its name.
 
 ### Add/Edit POI Categories
 
