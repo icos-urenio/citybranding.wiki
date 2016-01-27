@@ -64,3 +64,6 @@ Although the Brands are created mainly by their owners, the Administrators can m
 
 ![Brands Management Screen](http://www.urenio.org/github-images/citybranding/12-admin-manage-Brands.png)
 
+The Administrators can create new Brands and edit the existing ones.
+
+![Brands Management Screen](http://www.urenio.org/github-images/citybranding/13-admin-edit-Brand.png)
