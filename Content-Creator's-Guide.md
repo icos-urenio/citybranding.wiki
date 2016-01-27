@@ -6,7 +6,7 @@ After a successful login into the administration backend choose **Components > C
 
 The next screen allows you to manage the submitted POIs and to perform various actions such as: Publish / Unpublish, Filter, Sort, Edit, Delete, etc.
 
-![Manage POIs](http://www.urenio.org/github-images/2-admin-manage-POIs.png)
+![Manage POIs Screen](http://www.urenio.org/github-images/2-admin-manage-POIs.png)
 
 ***
 
@@ -16,9 +16,14 @@ You can add a new POI by clicking the **"New"** button on the upper-left corner.
 
 ![Add New POI Screen](http://www.urenio.org/github-images/3-admin-add-new-POI.png)
 
+By clicking the "Panorama Select" button you can add the details of a panoramic image.
+
+![Add Panorama Screen](http://www.urenio.org/github-images/4-admin-panorama-details.png)
+
 You can edit an existing POI by clicking its name in the "Manage POIs" screen.
 
 ### Add/Edit POI Categories
+
 
 
 ### Add/Edit POI Classifications
