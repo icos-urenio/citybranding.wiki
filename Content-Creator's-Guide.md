@@ -60,7 +60,7 @@ You can add new or edit the existing Classifications with the same way as the Ca
 
 ### Manage Brands
 
-Although the Brands are created mainly by their owners, the Administrators can manage them in the same way as they manage the Points of Interest by clicking the "Brands" menu option.
+Although the Brands are created mainly by their owners, the Administrators can manage them, in the same way as they manage the Points of Interest, by clicking the "Brands" menu option.
 
 ![Brands Management Screen](http://www.urenio.org/github-images/citybranding/12-admin-manage-Brands.png)
 
