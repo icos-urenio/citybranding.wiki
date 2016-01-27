@@ -4,5 +4,4 @@ An open source application that enables Municipalities to promote the identity o
 
 ## Get Started
 
-* Content Creator's Guide
-
+* [[Content Creator's Guide|Content-Creator's-Guide]]
