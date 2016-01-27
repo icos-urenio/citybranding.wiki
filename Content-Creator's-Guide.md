@@ -1,4 +1,4 @@
-### Manage Points of Interest (POIs)
+### Manage the Points of Interest (POIs)
 
 After a successful login into the administration backend choose **Components > City Branding**
 
@@ -20,7 +20,7 @@ By clicking the **"Panorama Select"** button, you can add the details of a panor
 
 ![Add Panorama Screen](http://www.urenio.org/github-images/citybranding/4-admin-panorama-details.png)
 
-In the **"Google Map"** tab you can set the location of the POI either by dragging the red marker in the exact position or by adding POI's address on the text-box and clicking the "Locate Address on the map" button.
+In the **"Google Map"** tab you can set the location of the POI either by dragging the red marker in the exact position or by adding POI's address on the textbox and clicking the "Locate Address on the map" button.
 
 ![Set POIs Location Screen](http://www.urenio.org/github-images/citybranding/5-admin-set-location.png)
 
@@ -34,17 +34,22 @@ You can edit an existing POI by clicking its name in the "Manage POIs" screen. T
 
 ***
 
-### Add/Edit POI Categories
+### Add/Edit POI Categories and Classifications
 
-You can manage POIs' categories by clicking **"POI Categories"** menu option in the "Manage POIs" screen.
+Points of Interest can be organised by **"Categories"** and **"Classifications".**
+
+You can manage POIs' Categories by clicking **"POI Categories"** menu option in the "Manage POIs" screen.
 
 ![Manage POI Categories Screen](http://www.urenio.org/github-images/citybranding/8-admin-manage-POIs-categories.png)
 
 You can add a new Category by clicking the **"New"** button on the upper-left corner while you can edit an existing one by clicking its name in the "POI Categories" screen. In the next screen, you can add or edit the category details.
 
-![Manage POI Categories Screen](http://www.urenio.org/github-images/citybranding/9-admin-add-category.png)
+![Add a new Category Screen](http://www.urenio.org/github-images/citybranding/9-admin-add-category.png)
 
 You can add an icon per category by selecting the **"Options"** tab and clicking **"Image > Select"**.
 
 ![Manage Category Image Screen](http://www.urenio.org/github-images/citybranding/10-admin-add-category.-icon.png)
 
+You can manage POIs' Classifications by clicking **"Classifications"** menu option. The functionality of this page is the same with the "Manage POI Categories" screen.
+
+![Manage Category Image Screen](http://www.urenio.org/github-images/citybranding/11-admin-manage-POIs-classifications.png)
