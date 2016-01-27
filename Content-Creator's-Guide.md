@@ -50,6 +50,17 @@ You can add an icon per category by selecting the **"Options"** tab and clicking
 
 ![Manage Category Image Screen](http://www.urenio.org/github-images/citybranding/10-admin-add-category.-icon.png)
 
-You can manage POIs' Classifications by clicking **"Classifications"** menu option. The functionality of this page is the same with the "Manage POI Categories" screen.
+You can manage POIs' Classifications by clicking **"Classifications"** menu option. The functionality of this page is the same as the "Manage POI Categories" screen.
 
 ![Manage Category Image Screen](http://www.urenio.org/github-images/citybranding/11-admin-manage-POIs-classifications.png)
+
+You can add new or edit the existing Classifications with the same way as the Categories.
+
+***
+
+### Manage Brands
+
+Although the Brands are created mainly by their owners, the Administrators can manage them in the same way as they manage the Points of Interest by clicking the "Brands" menu option.
+
+![Brands Management Screen](http://www.urenio.org/github-images/citybranding/12-admin-manage-Brands.png)
+
