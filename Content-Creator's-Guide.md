@@ -26,7 +26,7 @@ In the **"Google Map"** tab you can set the location of the POI either by draggi
 
 You can set the language of a POI in the **"Publishing"** tab. In the same screen, you can set and see other publishing details. In the case of a multilingual site, you should create the same POI as many times as the supported language (We work to improve this issue).
 
-![Set POIs Language Screen](http://www.urenio.org/github-images/citybranding/6-admin-set-location.png).
+![Set POIs Language Screen](http://www.urenio.org/github-images/citybranding/6-admin-set-language.png).
 
 You can edit an existing POI by clicking its name in the "Manage POIs" screen. The "Edit POI" screen has similar functionality with the "Add New POI" screen that has been described previously.
 
