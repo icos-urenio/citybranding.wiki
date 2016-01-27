@@ -43,3 +43,8 @@ You can manage POIs' categories by clicking **"POI Categories"** menu option in 
 You can add a new Category by clicking the **"New"** button on the upper-left corner, while you can an existing one by clicking its name in the "POI Categories" screen. In the next screen, you can add or edit the category details.
 
 ![Manage POI Categories Screen](http://www.urenio.org/github-images/citybranding/9-admin-add-category.png)
+
+You can add an icon per category by selecting the **"Options"** tab and clicking **"Image > Select"**.
+
+![Manage Category Image Screen](http://www.urenio.org/github-images/citybranding/10-admin-add-category.-icon.png)
+
